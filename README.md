@@ -6,11 +6,11 @@ Campaign Copilot helps companies use AI-suggestions and past campaign performanc
 
 # Live demo
 
-To view the live demo, use the public link which has been provided on Brightspace and also here [<demo link>] (<https://campaigncopilot1.lovable.app/>) or in the docx file uploaded to this repository. 
+To view the live demo, use the public link which has been provided on Brightspace and here (<https://campaigncopilot1.lovable.app/>) or in the docx file uploaded to this repository. 
 
 # Presentation material
 
-Our presentation material is built into the application’s [How It Works] (https://campaigncopilot1.lovable.app/how-it-works) and [Risks & Guardrails] (https://campaigncopilot1.lovable.app/risks-guardrails) pages.
+Our presentation material is built into the application’s How It Works (https://campaigncopilot1.lovable.app/how-it-works) and Risks & Guardrails (https://campaigncopilot1.lovable.app/risks-guardrails) pages.
 
 # Team
 
